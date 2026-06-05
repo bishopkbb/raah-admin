@@ -25,7 +25,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title:       "RAAH Admin — Super Admin Portal",
+  title:       "RAAH Admin Portal",
   description: "RAAH Technologies enterprise home health platform management.",
   icons: {
     icon: [
